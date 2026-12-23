@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" fill="none">
+  <rect width="800" height="450" fill="#0b1120"/>
+  <circle cx="650" cy="90" r="150" fill="#f59e0b" fill-opacity="0.09"/>
+  <circle cx="140" cy="360" r="130" fill="#14b8a6" fill-opacity="0.08"/>
+  <rect x="68" y="46" width="664" height="358" rx="16" fill="#0f172a" stroke="#334155" stroke-width="1.5"/>
+  <!-- Top Nav -->
+  <rect x="94" y="72" width="130" height="14" rx="7" fill="#f59e0b"/>
+  <rect x="456" y="72" width="52" height="12" rx="6" fill="#334155"/>
+  <rect x="520" y="72" width="52" height="12" rx="6" fill="#334155"/>
+  <rect x="584" y="72" width="52" height="12" rx="6" fill="#334155"/>
+  <rect x="648" y="72" width="56" height="12" rx="6" fill="#2dd4bf"/>
+  <!-- Hero Banner -->
+  <rect x="94" y="106" width="610" height="126" rx="14" fill="#17243b" stroke="#f59e0b" stroke-opacity="0.4"/>
+  <path d="M94 212 Q260 154 420 198 T704 174 L704 232 L94 232 Z" fill="#f59e0b" fill-opacity="0.16"/>
+  <circle cx="624" cy="148" r="24" fill="#f59e0b" fill-opacity="0.75"/>
+  <rect x="120" y="132" width="230" height="18" rx="9" fill="#f8fafc"/>
+  <rect x="120" y="160" width="170" height="10" rx="5" fill="#cbd5e1"/>
+  <rect x="120" y="186" width="106" height="24" rx="8" fill="#f59e0b"/>
+  <!-- Destination Cards -->
+  <rect x="94" y="252" width="190" height="126" rx="12" fill="#162238" stroke="#293855"/>
+  <rect x="110" y="268" width="158" height="58" rx="8" fill="#14b8a6" fill-opacity="0.22"/>
+  <rect x="110" y="338" width="100" height="11" rx="5.5" fill="#e2e8f0"/>
+  <rect x="110" y="356" width="140" height="8" rx="4" fill="#94a3b8"/>
+
+  <rect x="304" y="252" width="190" height="126" rx="12" fill="#162238" stroke="#293855"/>
+  <rect x="320" y="268" width="158" height="58" rx="8" fill="#f59e0b" fill-opacity="0.22"/>
+  <rect x="320" y="338" width="112" height="11" rx="5.5" fill="#e2e8f0"/>
+  <rect x="320" y="356" width="132" height="8" rx="4" fill="#94a3b8"/>
+
+  <rect x="514" y="252" width="190" height="126" rx="12" fill="#162238" stroke="#293855"/>
+  <rect x="530" y="268" width="158" height="58" rx="8" fill="#38bdf8" fill-opacity="0.22"/>
+  <rect x="530" y="338" width="106" height="11" rx="5.5" fill="#e2e8f0"/>
+  <rect x="530" y="356" width="144" height="8" rx="4" fill="#94a3b8"/>
+</svg>

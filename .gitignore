@@ -1,0 +1,5 @@
+__pycache__/
+*.pyc
+data/messages.json
+.DS_Store
+Thumbs.db

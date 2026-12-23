@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" fill="none">
+  <rect width="800" height="450" fill="#0b1120"/>
+  <circle cx="140" cy="360" r="140" fill="#f59e0b" fill-opacity="0.07"/>
+  <rect x="68" y="48" width="664" height="354" rx="16" fill="#0f172a" stroke="#334155" stroke-width="1.5"/>
+  <!-- Left Card -->
+  <rect x="96" y="76" width="286" height="150" rx="14" fill="#16233b" stroke="#14b8a6" stroke-opacity="0.45"/>
+  <rect x="120" y="98" width="100" height="10" rx="5" fill="#94a3b8"/>
+  <rect x="120" y="122" width="180" height="24" rx="8" fill="#f8fafc"/>
+  <rect x="120" y="170" width="90" height="28" rx="8" fill="#14b8a6" fill-opacity="0.25" stroke="#14b8a6"/>
+  <rect x="224" y="170" width="110" height="28" rx="8" fill="#f59e0b" fill-opacity="0.2" stroke="#f59e0b"/>
+  <!-- Transaction List -->
+  <rect x="96" y="244" width="286" height="132" rx="12" fill="#131c31" stroke="#293855"/>
+  <rect x="116" y="264" width="140" height="10" rx="5" fill="#e2e8f0"/>
+  <rect x="310" y="264" width="52" height="10" rx="5" fill="#2dd4bf"/>
+  <rect x="116" y="294" width="120" height="10" rx="5" fill="#94a3b8"/>
+  <rect x="310" y="294" width="52" height="10" rx="5" fill="#fbbf24"/>
+  <rect x="116" y="324" width="150" height="10" rx="5" fill="#94a3b8"/>
+  <rect x="310" y="324" width="52" height="10" rx="5" fill="#22c55e"/>
+  <!-- Right Cashflow Chart -->
+  <rect x="404" y="76" width="300" height="300" rx="14" fill="#131c31" stroke="#293855"/>
+  <rect x="428" y="100" width="130" height="12" rx="6" fill="#e2e8f0"/>
+  <rect x="436" y="246" width="34" height="98" rx="6" fill="#14b8a6"/>
+  <rect x="486" y="210" width="34" height="134" rx="6" fill="#38bdf8"/>
+  <rect x="536" y="182" width="34" height="162" rx="6" fill="#2dd4bf"/>
+  <rect x="586" y="228" width="34" height="116" rx="6" fill="#f59e0b"/>
+  <rect x="636" y="160" width="34" height="184" rx="6" fill="#22c55e"/>
+</svg>

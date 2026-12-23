@@ -1,0 +1,353 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Meet Pidhadiya — Python &amp; Full-Stack Developer Portfolio</title>
+  <meta name="description" content="Portfolio of Meet Pidhadiya — Python, Django, FastAPI, ML/OpenCV &amp; Full-Stack Web Projects." />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Meet Pidhadiya — Python &amp; Full-Stack Developer Portfolio" />
+  <meta property="og:description" content="Explore projects in Python, Django, FastAPI, Machine Learning &amp; Web Development, automatically synced with GitHub (@MeetPidhadiya008)." />
+  <meta property="og:url" content="https://meetpidhadiya008.github.io/" />
+  <meta property="og:image" content="https://meetpidhadiya008.github.io/assets/og-preview.png" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Meet Pidhadiya — Python &amp; Full-Stack Developer Portfolio" />
+  <meta name="twitter:description" content="Python, Django, FastAPI, ML/OpenCV &amp; Full-Stack Developer Portfolio." />
+  <meta name="twitter:image" content="https://meetpidhadiya008.github.io/assets/og-preview.png" />
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <div class="bg-grid" aria-hidden="true"></div>
+  <div class="bg-glow bg-glow-1" aria-hidden="true"></div>
+  <div class="bg-glow bg-glow-2" aria-hidden="true"></div>
+
+  <!-- Navbar -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#top" class="brand" id="nav-brand">
+        <span class="brand-mark" id="brand-initials">MP</span>
+        <span class="brand-name" id="brand-name">Meet Pidhadiya</span>
+      </a>
+
+      <nav class="nav-links" aria-label="Primary Navigation">
+        <a href="#projects">Projects</a>
+        <a href="#skills">Skills</a>
+        <a href="#experience">Experience</a>
+        <a href="#contact">Contact</a>
+      </nav>
+
+      <div class="header-actions">
+        <a href="resume.html" class="btn btn-accent btn-sm" id="nav-resume-btn">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/></svg>
+          <span>Resume</span>
+        </a>
+        <button type="button" class="icon-btn" id="theme-toggle" aria-label="Toggle color theme" title="Toggle Dark / Light Theme">
+          <svg class="icon-sun" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="5"/><line x1="12" y1="1" x2="12" y2="3"/><line x1="12" y1="21" x2="12" y2="23"/><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"/><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"/><line x1="1" y1="12" x2="3" y2="12"/><line x1="21" y1="12" x2="23" y2="12"/><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"/><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"/></svg>
+          <svg class="icon-moon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+        </button>
+        <button type="button" class="icon-btn mobile-menu-btn" id="mobile-menu-toggle" aria-label="Open menu">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Nav Drawer -->
+    <div id="mobile-nav" class="mobile-nav" hidden>
+      <a href="#projects">Projects</a>
+      <a href="#skills">Skills</a>
+      <a href="#experience">Experience</a>
+      <a href="#contact">Contact</a>
+      <div class="mobile-nav-actions">
+        <a href="resume.html" class="btn btn-accent btn-sm">View Resume</a>
+      </div>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- Hero Section -->
+    <section class="hero section">
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <div class="availability-pill">
+            <span class="pulse-dot"></span>
+            <span id="hero-availability">Open to Python, Backend &amp; Full-Stack Roles</span>
+          </div>
+          <h1 class="hero-title">
+            Hi, I&rsquo;m <span class="text-gradient" id="hero-name">Meet Pidhadiya</span>
+          </h1>
+          <p class="hero-headline" id="hero-headline"></p>
+          <p class="hero-bio" id="hero-bio"></p>
+
+          <div class="hero-ctas">
+            <a href="#projects" class="btn btn-primary">
+              <span>Explore All Projects</span>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+            </a>
+            <a href="resume.html" class="btn btn-accent">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/></svg>
+              <span>View Resume</span>
+            </a>
+            <a id="hero-linkedin-btn" href="https://www.linkedin.com/in/meetpidhadiya/" target="_blank" rel="noopener noreferrer" class="btn btn-outline">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77z"/></svg>
+              <span>LinkedIn</span>
+            </a>
+            <a id="hero-github-btn" href="https://github.com/MeetPidhadiya008" target="_blank" rel="noopener noreferrer" class="btn btn-ghost">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2A10 10 0 0 0 2 12c0 4.42 2.87 8.17 6.84 9.5.5.08.66-.23.66-.5v-1.69c-2.77.6-3.36-1.34-3.36-1.34-.46-1.16-1.11-1.47-1.11-1.47-.91-.62.07-.6.07-.6 1 .07 1.53 1.03 1.53 1.03.87 1.52 2.34 1.07 2.91.83.09-.65.35-1.09.63-1.34-2.22-.25-4.55-1.11-4.55-4.92 0-1.11.38-2 1.03-2.71-.1-.25-.45-1.29.1-2.64 0 0 .84-.27 2.75 1.02.79-.22 1.65-.33 2.5-.33.85 0 1.71.11 2.5.33 1.91-1.29 2.75-1.02 2.75-1.02.55 1.35.2 2.39.1 2.64.65.71 1.03 1.6 1.03 2.71 0 3.82-2.34 4.66-4.57 4.91.36.31.69.92.69 1.85V21c0 .27.16.59.67.5C19.14 20.16 22 16.42 22 12A10 10 0 0 0 12 2z"/></svg>
+              <span>GitHub</span>
+            </a>
+          </div>
+
+          <div class="stats-grid" id="hero-stats"></div>
+        </div>
+
+        <aside class="hero-card" aria-label="Quick Profile Summary">
+          <div class="hero-card-header">
+            <div class="avatar-badge" id="card-initials">MP</div>
+            <div>
+              <div class="card-role" id="card-role">Python &amp; Full-Stack Developer</div>
+              <div class="card-location" id="card-location">Ahmedabad, Gujarat, India</div>
+            </div>
+          </div>
+
+          <ul class="highlights-list" id="about-highlights"></ul>
+
+          <div class="hero-card-footer">
+            <button type="button" class="btn btn-sm btn-ghost copy-email-btn" id="hero-copy-email">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg>
+              <span id="hero-email-text">Copy Email</span>
+            </button>
+            <a href="resume.html" class="btn btn-sm btn-accent">
+              <span>Open Resume</span>
+            </a>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- Projects Showcase Section -->
+    <section id="projects" class="section">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <span class="section-kicker">Portfolio Showcase</span>
+            <h2 class="section-title">All Projects &amp; GitHub Repositories</h2>
+            <p class="section-subtitle">Automatically synced with public repositories from <strong>@MeetPidhadiya008</strong> on GitHub.</p>
+          </div>
+          <div class="github-sync-pill" id="github-sync-status">
+            <span class="pulse-dot"></span>
+            <span id="github-sync-text">Synced with GitHub</span>
+          </div>
+        </div>
+
+        <!-- Filters & Search Controls -->
+        <div class="projects-toolbar">
+          <div class="filter-pills" id="category-filters" role="tablist" aria-label="Project categories"></div>
+
+          <div class="toolbar-right">
+            <label class="toggle-chip">
+              <input type="checkbox" id="featured-only-toggle" />
+              <span>Featured Only</span>
+            </label>
+            <div class="search-box">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
+              <input type="search" id="project-search" placeholder="Search title or tech (e.g. Python, Django)..." aria-label="Search projects" />
+            </div>
+          </div>
+        </div>
+
+        <div class="results-meta" id="projects-count-meta"></div>
+
+        <!-- Projects Grid -->
+        <div class="projects-grid" id="projects-grid"></div>
+
+        <div class="empty-state" id="projects-empty" hidden>
+          <h3>No matching projects found</h3>
+          <p>Try clearing your search or switching back to &ldquo;All&rdquo; categories.</p>
+          <button type="button" class="btn btn-outline btn-sm" id="reset-filters-btn">Show All Projects</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Skills Matrix Section -->
+    <section id="skills" class="section section-alt">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <span class="section-kicker">Capabilities</span>
+            <h2 class="section-title">Technical Skills &amp; Stack</h2>
+            <p class="section-subtitle">Technologies, frameworks, and tools used across internship and academic projects.</p>
+          </div>
+        </div>
+        <div class="skills-grid" id="skills-grid"></div>
+      </div>
+    </section>
+
+    <!-- Experience, Education & Certifications -->
+    <section id="experience" class="section">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <span class="section-kicker">Background</span>
+            <h2 class="section-title">Experience, Education &amp; Certifications</h2>
+            <p class="section-subtitle">Professional internship experience, B.Tech Computer Engineering background, and verified credentials.</p>
+          </div>
+        </div>
+
+        <div class="background-grid">
+          <div>
+            <h3 class="column-heading">Work Experience</h3>
+            <div class="timeline" id="experience-timeline"></div>
+          </div>
+          <div>
+            <h3 class="column-heading">Education &amp; Certifications</h3>
+            <div class="education-stack" id="education-list"></div>
+            <div class="certs-card">
+              <h4>Certifications &amp; Credentials</h4>
+              <ul class="certs-list" id="certifications-list"></ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="section section-alt">
+      <div class="container contact-grid">
+        <div class="contact-info">
+          <span class="section-kicker">Let&rsquo;s Connect</span>
+          <h2 class="section-title">Get In Touch</h2>
+          <p class="section-subtitle">Open to Python, Backend, and Full-Stack Software Engineering opportunities. Connect via LinkedIn, GitHub, email, or send a message below.</p>
+
+          <div class="contact-cards">
+            <a id="contact-linkedin-link" href="https://www.linkedin.com/in/meetpidhadiya/" target="_blank" rel="noopener noreferrer" class="contact-link-card">
+              <div>
+                <div class="contact-label">LinkedIn</div>
+                <div class="contact-value" id="contact-linkedin-display">linkedin.com/in/meetpidhadiya</div>
+              </div>
+              <span>&rarr;</span>
+            </a>
+            <a id="contact-github-link" href="https://github.com/MeetPidhadiya008" target="_blank" rel="noopener noreferrer" class="contact-link-card">
+              <div>
+                <div class="contact-label">GitHub</div>
+                <div class="contact-value" id="contact-github-display">github.com/MeetPidhadiya008</div>
+              </div>
+              <span>&rarr;</span>
+            </a>
+            <button type="button" class="contact-link-card contact-copy-card" id="contact-copy-email-btn">
+              <div>
+                <div class="contact-label">Direct Email (Click to Copy)</div>
+                <div class="contact-value" id="contact-email-display">meetpidhadiya008@gmail.com</div>
+              </div>
+              <span>Copy</span>
+            </button>
+            <a id="contact-phone-link" href="tel:+916355971775" class="contact-link-card">
+              <div>
+                <div class="contact-label">Phone</div>
+                <div class="contact-value" id="contact-phone-display">+91 6355971775</div>
+              </div>
+              <span>&rarr;</span>
+            </a>
+          </div>
+        </div>
+
+        <form class="contact-form" id="contact-form">
+          <h3>Send a Quick Message</h3>
+          <div class="form-row">
+            <label for="contact-sender-name">Your Name</label>
+            <input id="contact-sender-name" name="name" type="text" required placeholder="Recruiter / Founder name" />
+          </div>
+          <div class="form-row">
+            <label for="contact-sender-email">Your Email</label>
+            <input id="contact-sender-email" name="email" type="email" required placeholder="you@company.com" />
+          </div>
+          <div class="form-row">
+            <label for="contact-message">Message</label>
+            <textarea id="contact-message" name="message" rows="4" required placeholder="Tell me about the role, project, or opportunity..."></textarea>
+          </div>
+          <button type="submit" class="btn btn-primary btn-full">Send Message</button>
+          <p class="form-note" id="contact-form-status"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>&copy; <span id="footer-year"></span> <span id="footer-name">Meet Pidhadiya</span>. Portfolio &amp; Projects Showcase.</p>
+      <div class="footer-links">
+        <a href="#projects" class="link-btn">Projects</a>
+        <a href="resume.html" class="link-btn">Resume</a>
+        <a id="footer-github-link" href="https://github.com/MeetPidhadiya008" target="_blank" rel="noopener noreferrer" class="link-btn">GitHub</a>
+        <a id="footer-linkedin-link" href="https://www.linkedin.com/in/meetpidhadiya/" target="_blank" rel="noopener noreferrer" class="link-btn">LinkedIn</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Project Case Study Modal -->
+  <div id="project-modal" class="modal-overlay" hidden role="dialog" aria-modal="true" aria-labelledby="modal-project-title">
+    <div class="modal-card modal-lg">
+      <button type="button" class="modal-close" id="close-project-modal" aria-label="Close modal">&times;</button>
+      <div class="modal-banner">
+        <img id="modal-project-image" src="" alt="" />
+        <div class="modal-banner-badges">
+          <span class="tag-pill" id="modal-project-category"></span>
+          <span class="tag-pill tag-amber" id="modal-project-status"></span>
+        </div>
+      </div>
+      <div class="modal-body">
+        <div class="modal-top-meta">
+          <span id="modal-project-role"></span>
+          <span>&bull;</span>
+          <span id="modal-project-timeline"></span>
+          <span>&bull;</span>
+          <span id="modal-project-year"></span>
+        </div>
+        <h2 id="modal-project-title"></h2>
+        <p class="modal-tagline" id="modal-project-tagline"></p>
+
+        <div class="impact-callout" id="modal-impact-box">
+          <strong>Key Impact:</strong> <span id="modal-project-impact"></span>
+        </div>
+
+        <div class="case-study-grid">
+          <div class="case-block">
+            <h4>The Challenge</h4>
+            <p id="modal-project-problem"></p>
+          </div>
+          <div class="case-block">
+            <h4>Solution &amp; Architecture</h4>
+            <p id="modal-project-solution"></p>
+          </div>
+        </div>
+
+        <div class="case-block">
+          <h4>Key Deliverables &amp; Highlights</h4>
+          <ul class="highlights-list" id="modal-project-highlights"></ul>
+        </div>
+
+        <div class="case-block">
+          <h4>Tech Stack</h4>
+          <div class="tech-tags" id="modal-project-tech"></div>
+        </div>
+
+        <div class="modal-actions-bar">
+          <div class="modal-links">
+            <a id="modal-live-link" href="#" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-sm">Live Demo &nearr;</a>
+            <a id="modal-github-link" href="#" target="_blank" rel="noopener noreferrer" class="btn btn-outline btn-sm">View on GitHub &nearr;</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast Container -->
+  <div id="toast-container" class="toast-container" aria-live="polite"></div>
+
+  <script src="data/portfolio-data.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" fill="none">
+  <rect width="800" height="450" fill="#090f1d"/>
+  <circle cx="150" cy="100" r="140" fill="#38bdf8" fill-opacity="0.08"/>
+  <circle cx="640" cy="360" r="140" fill="#14b8a6" fill-opacity="0.08"/>
+  <rect x="68" y="46" width="664" height="358" rx="16" fill="#0f172a" stroke="#334155" stroke-width="1.5"/>
+  <!-- Left Camera / Face Detection Box -->
+  <rect x="96" y="76" width="290" height="298" rx="14" fill="#131d33" stroke="#293855"/>
+  <rect x="136" y="108" width="210" height="210" rx="18" fill="#0f172a" stroke="#2dd4bf" stroke-width="2" stroke-dasharray="10 6"/>
+  <circle cx="241" cy="204" r="56" fill="#1e293b" stroke="#38bdf8" stroke-width="2"/>
+  <circle cx="222" cy="192" r="6" fill="#2dd4bf"/>
+  <circle cx="260" cy="192" r="6" fill="#2dd4bf"/>
+  <path d="M220 220 Q241 238 262 220" stroke="#2dd4bf" stroke-width="4" stroke-linecap="round"/>
+  <rect x="148" y="334" width="186" height="22" rx="8" fill="#14b8a6" fill-opacity="0.2" stroke="#14b8a6"/>
+  <!-- Right MobileNet Class Confidence Bars -->
+  <rect x="410" y="76" width="294" height="298" rx="14" fill="#131d33" stroke="#293855"/>
+  <rect x="434" y="100" width="150" height="12" rx="6" fill="#e2e8f0"/>
+  <rect x="434" y="122" width="110" height="8" rx="4" fill="#2dd4bf"/>
+
+  <rect x="434" y="156" width="64" height="9" rx="4.5" fill="#cbd5e1"/>
+  <rect x="434" y="172" width="244" height="14" rx="7" fill="#1e293b"/>
+  <rect x="434" y="172" width="212" height="14" rx="7" fill="#14b8a6"/>
+
+  <rect x="434" y="204" width="76" height="9" rx="4.5" fill="#cbd5e1"/>
+  <rect x="434" y="220" width="244" height="14" rx="7" fill="#1e293b"/>
+  <rect x="434" y="220" width="112" height="14" rx="7" fill="#38bdf8"/>
+
+  <rect x="434" y="252" width="58" height="9" rx="4.5" fill="#cbd5e1"/>
+  <rect x="434" y="268" width="244" height="14" rx="7" fill="#1e293b"/>
+  <rect x="434" y="268" width="64" height="14" rx="7" fill="#f59e0b"/>
+
+  <rect x="434" y="304" width="244" height="44" rx="10" fill="#16263d" stroke="#38bdf8" stroke-opacity="0.4"/>
+  <rect x="450" y="320" width="160" height="10" rx="5" fill="#94a3b8"/>
+</svg>
