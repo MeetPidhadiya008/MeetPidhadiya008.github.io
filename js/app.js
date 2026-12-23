@@ -565,7 +565,6 @@
       const img = document.createElement("img");
       img.src = sanitizeUrl(proj.image, "assets/projects/project-commerce.svg");
       img.alt = `${proj.title} preview`;
-      img.loading = "lazy";
       img.addEventListener("error", () => {
         img.src = "assets/projects/project-commerce.svg";
       });
@@ -834,12 +833,17 @@
     document.getElementById("theme-toggle")?.addEventListener("click", toggleTheme);
 
     const mobileNav = document.getElementById("mobile-nav");
-    document.getElementById("mobile-menu-toggle")?.addEventListener("click", () => {
-      if (mobileNav) mobileNav.hidden = !mobileNav.hidden;
+    const mobileToggle = document.getElementById("mobile-menu-toggle");
+    mobileToggle?.addEventListener("click", () => {
+      if (!mobileNav) return;
+      const isOpening = mobileNav.hidden;
+      mobileNav.hidden = !isOpening;
+      mobileToggle.setAttribute("aria-expanded", String(isOpening));
     });
     mobileNav?.querySelectorAll("a").forEach((a) => {
       a.addEventListener("click", () => {
         mobileNav.hidden = true;
+        mobileToggle?.setAttribute("aria-expanded", "false");
       });
     });
 
