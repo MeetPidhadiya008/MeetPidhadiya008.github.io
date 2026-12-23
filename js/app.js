@@ -427,10 +427,11 @@
 
     const enriched = { summary: null, languages: null };
     try {
-      const branch = proj.defaultBranch || "main";
+      const branch = encodeURIComponent(proj.defaultBranch || "main");
+      const safeRepo = encodeURIComponent(proj.repoName);
       const [readmeRes, langRes] = await Promise.allSettled([
-        fetch(`https://raw.githubusercontent.com/${GITHUB_USERNAME}/${proj.repoName}/${branch}/README.md`),
-        fetch(`https://api.github.com/repos/${GITHUB_USERNAME}/${proj.repoName}/languages`)
+        fetch(`https://raw.githubusercontent.com/${GITHUB_USERNAME}/${safeRepo}/${branch}/README.md`),
+        fetch(`https://api.github.com/repos/${GITHUB_USERNAME}/${safeRepo}/languages`)
       ]);
 
       if (readmeRes.status === "fulfilled" && readmeRes.value.ok) {

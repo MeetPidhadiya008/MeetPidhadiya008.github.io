@@ -34,11 +34,32 @@ def load_portfolio_from_js(path: Path = DATA_JS_PATH) -> dict[str, Any]:
     return json.loads(snippet)
 
 
+BLOCKED_PATHS = {
+    "/data/messages.json",
+    "/server.py",
+    "/start-portfolio.bat",
+    "/.gitignore",
+    "/.nojekyll",
+    "/vercel.json",
+}
+
+
 class PortfolioRequestHandler(SimpleHTTPRequestHandler):
     """Serve static portfolio assets and read-only JSON APIs + contact endpoint."""
 
     def __init__(self, *args: Any, **kwargs: Any) -> None:
         super().__init__(*args, directory=str(BASE_DIR), **kwargs)
+
+    def end_headers(self) -> None:
+        self.send_header("X-Content-Type-Options", "nosniff")
+        self.send_header("X-Frame-Options", "DENY")
+        self.send_header("Referrer-Policy", "strict-origin-when-cross-origin")
+        self.send_header("Permissions-Policy", "camera=(), microphone=(), geolocation=()")
+        super().end_headers()
+
+    def list_directory(self, path: Any) -> None:
+        self._send_json(HTTPStatus.FORBIDDEN, {"error": "Directory listing disabled"})
+        return None
 
     def _send_json(self, status: HTTPStatus, payload: dict[str, Any]) -> None:
         body = json.dumps(payload, ensure_ascii=False).encode("utf-8")
@@ -67,6 +88,10 @@ class PortfolioRequestHandler(SimpleHTTPRequestHandler):
 
     def do_GET(self) -> None:
         path = urlparse(self.path).path
+        normalized = path.lower().rstrip("/") or "/"
+        if normalized in BLOCKED_PATHS or normalized.startswith("/.git") or normalized.startswith("/__pycache__"):
+            self._send_json(HTTPStatus.FORBIDDEN, {"error": "Access denied"})
+            return
         if path == "/api/health":
             self._send_json(HTTPStatus.OK, {"ok": True, "mode": "read-only-portfolio"})
             return
