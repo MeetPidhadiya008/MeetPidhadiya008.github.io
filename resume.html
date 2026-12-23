@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data:; object-src 'none'; base-uri 'self'; form-action 'none'; upgrade-insecure-requests" />
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data:; frame-src 'self'; object-src 'none'; base-uri 'self'; form-action 'none'; upgrade-insecure-requests" />
   <meta name="referrer" content="strict-origin-when-cross-origin" />
   <title>Meet Pidhadiya — Resume</title>
   <link rel="icon" type="image/svg+xml" href="assets/favicon.svg" />
@@ -15,100 +15,45 @@
 <body>
   <div class="toolbar">
     <a href="index.html" class="btn btn-back">&larr; Back to Portfolio</a>
-    <button type="button" id="print-resume-btn" class="btn btn-print">Download / Print PDF</button>
+    <div class="toolbar-actions">
+      <a id="open-pdf-btn" href="assets/resume.pdf" target="_blank" rel="noopener noreferrer" class="btn btn-back" hidden>Open PDF Fullscreen</a>
+      <a id="resume-pdf-download" href="assets/resume.pdf" download="Meet_Pidhadiya_Resume.pdf" class="btn btn-print" hidden>Download PDF</a>
+      <button type="button" id="print-resume-btn" class="btn btn-print">Download / Print PDF</button>
+    </div>
   </div>
 
-  <main class="sheet">
+  <!-- Structured HTML Resume (populated from data/resume-data.js) -->
+  <main id="resume-sheet" class="sheet">
     <header class="resume-header">
-      <h1 class="resume-name">PIDHADIYA MEET</h1>
-      <div class="contact-bar">
-        <a href="tel:+916355971775">+91 6355971775</a>
-        <a href="mailto:meetpidhadiya008@gmail.com">meetpidhadiya008@gmail.com</a>
-        <a href="https://www.linkedin.com/in/meetpidhadiya/" target="_blank" rel="noopener noreferrer">linkedin.com/in/meetpidhadiya</a>
-        <a href="https://github.com/MeetPidhadiya008" target="_blank" rel="noopener noreferrer">github.com/MeetPidhadiya008</a>
-      </div>
+      <h1 id="resume-name" class="resume-name">PIDHADIYA MEET</h1>
+      <div id="resume-contact-bar" class="contact-bar"></div>
     </header>
 
-    <p class="summary-line">
-      <strong>SUMMARY &mdash;</strong> Motivated Computer Science graduate with a strong foundation in Python and modern web technologies including HTML, CSS, and JavaScript. Hands-on experience with backend frameworks such as Django and FastAPI, along with working knowledge of AWS for cloud-based solutions. Passionate about problem-solving and continuous learning, eager to apply technical skills to solve real-world challenges and contribute to innovative projects.
-    </p>
+    <p id="resume-summary" class="summary-line"></p>
 
     <h2 class="sec-title">Technical Skills</h2>
-    <div class="skills-table">
-      <div class="skill-row"><strong>Languages &amp; Frameworks:</strong> Python, Django, FastAPI, JavaScript, HTML/CSS, Bootstrap</div>
-      <div class="skill-row"><strong>Cloud Platforms:</strong> AWS</div>
-      <div class="skill-row"><strong>Data &amp; ML Libraries:</strong> Pandas, Scikit-learn, OpenCV, Keras</div>
-      <div class="skill-row"><strong>Tools:</strong> Git, GitHub, Postman, PostgreSQL</div>
-    </div>
+    <div id="resume-skills" class="skills-table"></div>
 
     <h2 class="sec-title">Work Experience</h2>
-    <div class="entry-head">
-      <div>
-        <div class="entry-title">Codevibe Innovation</div>
-        <div class="entry-sub">Python Developer Intern</div>
-      </div>
-      <div class="entry-meta">Dec 2025 &ndash; Apr 2026</div>
-    </div>
-    <ul class="bullet-list">
-      <li>Gained hands-on experience building a Django-based e-commerce application covering backend development, database management, and user authentication.</li>
-      <li>Implemented features including product listing, shopping cart, and an order management system.</li>
-      <li>Worked with Django ORM to perform efficient database operations and queries.</li>
-      <li>Improved problem-solving, debugging, and writing clean, maintainable code.</li>
-      <li>Gained understanding of project structure, MVT architecture, and the full development lifecycle.</li>
-      <li>Collaborated on real-world project tasks and applied code optimization techniques.</li>
-      <li>Technologies: Python, Django, HTML, CSS, PostgreSQL, Git.</li>
-    </ul>
+    <div id="resume-experience"></div>
 
     <h2 class="sec-title">Projects</h2>
-    <div class="entry-head">
-      <div class="entry-title">Fruitables &ndash; E-Commerce Web Application</div>
-      <div class="entry-meta">Python, Django</div>
-    </div>
-    <ul class="bullet-list">
-      <li>Developed a full-featured web-based e-commerce application using the Django framework.</li>
-      <li>Designed and implemented product listing, category management, and shopping cart functionality.</li>
-      <li>Built a user authentication system including login, registration, and logout flows.</li>
-      <li>Developed an order management system to handle user orders and the checkout process.</li>
-      <li>Integrated Django ORM for efficient database operations and data handling.</li>
-      <li>Created responsive frontend pages using HTML and CSS with form validation and user input processing.</li>
-    </ul>
-
-    <div class="entry-head">
-      <div class="entry-title">Emotion Detection System</div>
-      <div class="entry-meta">Python, OpenCV, Keras</div>
-    </div>
-    <ul class="bullet-list">
-      <li>Designed and implemented a deep learning model to recognize emotions from text and facial expressions.</li>
-      <li>Enabled sentiment analysis capabilities for applications such as customer feedback and user experience improvement.</li>
-      <li>Gained practical experience with computer vision and NLP techniques.</li>
-    </ul>
+    <div id="resume-projects"></div>
 
     <h2 class="sec-title">Certifications</h2>
-    <ul class="bullet-list">
-      <li>Building Generative AI-Powered Applications with Python</li>
-      <li>Exploratory Data Analysis for Machine Learning</li>
-      <li>AWS Cloud Technical Essentials</li>
-      <li>Introduction to Software Engineering</li>
-      <li>Ethical Hacking Essentials (EHE)</li>
-    </ul>
+    <ul id="resume-certifications" class="bullet-list"></ul>
 
     <h2 class="sec-title">Education</h2>
-    <div class="entry-head">
-      <div>
-        <div class="entry-title">Bachelor of Technology &ndash; Computer Engineering (B.Tech)</div>
-        <div class="entry-sub">LJ University, Ahmedabad</div>
-      </div>
-      <div class="entry-meta">2022 &ndash; 2026</div>
-    </div>
-    <div class="entry-head">
-      <div>
-        <div class="entry-title">Higher Secondary Certificate (12 Science)</div>
-        <div class="entry-sub">Sanskar Vidhyalaya</div>
-      </div>
-      <div class="entry-meta">2020 &ndash; 2022</div>
-    </div>
+    <div id="resume-education"></div>
   </main>
 
+  <!-- PDF Resume Viewer (activated automatically when RESUME_CONFIG.mode === "pdf") -->
+  <section id="resume-pdf-container" class="pdf-viewer-wrap" hidden>
+    <iframe id="resume-pdf-frame" class="pdf-frame" title="Meet Pidhadiya Resume PDF"></iframe>
+    <p class="pdf-fallback-note">On mobile browsers, tap <strong>Download PDF</strong> or <strong>Open PDF Fullscreen</strong> above for the best reading view.</p>
+  </section>
+
+  <script src="data/resume-data.js"></script>
   <script src="js/resume.js"></script>
 </body>
 </html>

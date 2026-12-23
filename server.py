@@ -38,6 +38,7 @@ BLOCKED_PATHS = {
     "/data/messages.json",
     "/server.py",
     "/start-portfolio.bat",
+    "/update-resume.bat",
     "/.gitignore",
     "/.nojekyll",
     "/vercel.json",
@@ -89,7 +90,12 @@ class PortfolioRequestHandler(SimpleHTTPRequestHandler):
     def do_GET(self) -> None:
         path = urlparse(self.path).path
         normalized = path.lower().rstrip("/") or "/"
-        if normalized in BLOCKED_PATHS or normalized.startswith("/.git") or normalized.startswith("/__pycache__"):
+        if (
+            normalized in BLOCKED_PATHS
+            or normalized.startswith("/.git")
+            or normalized.startswith("/__pycache__")
+            or normalized.startswith("/scripts")
+        ):
             self._send_json(HTTPStatus.FORBIDDEN, {"error": "Access denied"})
             return
         if path == "/api/health":
