@@ -3,9 +3,9 @@
 // To edit the structured HTML resume text directly, update the fields in RESUME_DATA below.
 
 const RESUME_CONFIG = {
-  "mode": "html",
+  "mode": "pdf",
   "pdfPath": "assets/resume.pdf",
-  "updatedAt": "2026-12-23"
+  "updatedAt": "2026-12-24"
 };
 
 const RESUME_DATA = {
